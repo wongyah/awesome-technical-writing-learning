@@ -121,6 +121,7 @@ Now, you can use your writing skills to improve your technical documentation!
 ### Readability checkers
 
 - [Free Readability Checker](https://sitechecker.pro/readability-checker/) - For web pages (URL) and texts.
+- [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Checks six readability measures for pasted text without an account.
 - [Readability Formulas](https://readabilityformulas.com/readability-scoring-system.php) - For documents (.txt, .pdf, or .docx) and texts.
 - [Wordcalc](https://www.wordcalc.com/readability/) - For texts only.
 
