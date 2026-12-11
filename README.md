@@ -13,35 +13,35 @@ Want to suggest a resource? Check out the [Contribution Guidelines](https://gith
 <!-- omit from toc -->
 ## Contents
 
-1. [Technical writing](#technical-writing)
-   1. [Courses for beginners](#courses-for-beginners)
-   2. [Textbooks and tutorials](#textbooks-and-tutorials)
-   3. [Editorial style guides for technical writing](#editorial-style-guides-for-technical-writing)
-   4. [General purpose editorial style guides](#general-purpose-editorial-style-guides)
-   5. [Dictionaries](#dictionaries)
-   6. [Writing assistant software](#writing-assistant-software)
-   7. [Readability checkers](#readability-checkers)
-2. [Technical illustrations](#technical-illustrations)
-3. [Authoring formats](#authoring-formats)
-   1. [Markdown](#markdown)
-   2. [reStructuredText](#restructuredtext)
-   3. [DITA](#dita)
-   4. [S1000D](#s1000d)
-4. [Content accessibility](#content-accessibility)
-   1. [Introductory materials](#introductory-materials)
-   2. [Laws and regulations](#laws-and-regulations)
-   3. [Standards and specifications](#standards-and-specifications)
-5. [Text processing](#text-processing)
-   1. [Regular expressions](#regular-expressions)
-   2. [XSL](#xsl)
-   3. [PowerShell](#powershell)
-6. [Version control](#version-control)
-7. [Knowledge sharing](#knowledge-sharing)
-   1. [Blogs](#blogs)
-   2. [Podcasts](#podcasts)
-8. [Professional communications](#professional-communications)
-   1. [Webinars](#webinars)
-   2. [Conferences](#conferences)
+- [Technical writing](#technical-writing)
+  - [Courses for beginners](#courses-for-beginners)
+  - [Textbooks and tutorials](#textbooks-and-tutorials)
+  - [Editorial style guides for technical writing](#editorial-style-guides-for-technical-writing)
+  - [General purpose editorial style guides](#general-purpose-editorial-style-guides)
+  - [Dictionaries](#dictionaries)
+  - [Writing assistant software](#writing-assistant-software)
+  - [Readability checkers](#readability-checkers)
+- [Technical illustrations](#technical-illustrations)
+- [Authoring formats](#authoring-formats)
+  - [Markdown](#markdown)
+  - [reStructuredText](#restructuredtext)
+  - [DITA](#dita)
+  - [S1000D](#s1000d)
+- [Content accessibility](#content-accessibility)
+  - [Introductory materials](#introductory-materials)
+  - [Laws and regulations](#laws-and-regulations)
+  - [Standards and specifications](#standards-and-specifications)
+- [Text processing](#text-processing)
+  - [Regular expressions](#regular-expressions)
+  - [XSL](#xsl)
+  - [PowerShell](#powershell)
+- [Version control](#version-control)
+- [Knowledge sharing](#knowledge-sharing)
+  - [Blogs](#blogs)
+  - [Podcasts](#podcasts)
+- [Professional communications](#professional-communications)
+  - [Webinars](#webinars)
+  - [Conferences](#conferences)
 
 ---
 
@@ -111,9 +111,6 @@ Now, you can use your writing skills to improve your technical documentation!
 
 ### Writing assistant software
 
-- [DeepSeek](https://www.deepseek.com/) - Free and open-source AI chatbot with same performance to OpenAI's o1 model, developed by Chinese AI company DeepSeek.
-- [ChatGPT](https://chat.openai.com/) - AI chatbot developed by OpenAI.
-- [通义千问](https://tongyi.aliyun.com/qianwen/) - AI chatbot developed by Alibaba, one of China's largest technology companies.
 - [Grammarly](https://www.grammarly.com/) - Online grammar checker that automatically evaluates writing quality.
 - [QuillBot](https://quillbot.com/) - Online grammar checker and rewriting tool.
 - [LanguageTool](https://languagetool.org/) - AI-based spelling, style and grammar checker.
@@ -121,7 +118,7 @@ Now, you can use your writing skills to improve your technical documentation!
 ### Readability checkers
 
 - [Free Readability Checker](https://sitechecker.pro/readability-checker/) - For web pages (URL) and texts.
-- [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Checks six readability scores on any text you paste (no account required).
+- [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Checks six readability scores on any text you paste (without an account).
 - [Readability Formulas](https://readabilityformulas.com/readability-scoring-system.php) - For documents (.txt, .pdf, or .docx) and texts.
 - [Wordcalc](https://www.wordcalc.com/readability/) - For texts only.
 
@@ -320,7 +317,7 @@ Use an **💻 online tool** to experiment the regex in the tutorial. It will mak
 - [Regex 101](https://regex101.com/) - Online tool to build, test and debug regexes.
 - [RegExr](https://regexr.com/) - Online tool to learn, build and test regexes.
 - [Pyrexp](https://pythonium.net/regex) - Online tool to visualize, test and debug Python regexes.
-- [Buidl Now! Regular Expression Tester](https://buidlnow.com/tools/regex-tester) - Free online tool to test JavaScript regexes against sample text, without an account.
+- [Buidl Now! Regular Expression Tester](https://buidlnow.com/tools/regex-tester) - Online tool to test JavaScript regexes against sample text (without an account).
 
 > [!TIP]
 > You can also use a text editor with support for regex, such as VS Code.
