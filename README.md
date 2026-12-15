@@ -165,6 +165,7 @@ Can't wait to try it out? Just adopt a **✒️ Markdown editor**, then you are 
     - [Markdown Table Maker](https://github.com/kaisugi/vscode-markdown-tablemaker?tab=readme-ov-file#readme) - An extension to generate Markdown tables in an easy and intuitive way.
     - [Markdown PDF](https://github.com/yzane/vscode-markdown-pdf#readme) - An extension to convert Markdown files to PDF, PNG, JPEG, or HTML.
     - [Markdown Preview Enhanced](https://github.com/shd101wyy/markdown-preview-enhanced#readme) - An extension to enrich Markdown features in Atom and VS Code, featuring the integration of Pandoc.
+- [Akii Broken Links Auditor](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/broken-links/SKILL.md) - MIT-licensed Claude Code skill for checking links in local Markdown, MDX and HTML documentation or on a single live page.
 
 If you go deeper, you will find [the controversy over Markdown](https://ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/).
 
