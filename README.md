@@ -120,6 +120,7 @@ Now, you can use your writing skills to improve your technical documentation!
 - [Free Readability Checker](https://sitechecker.pro/readability-checker/) - For web pages (URL) and texts.
 - [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Checks six readability scores on any text you paste (without an account).
 - [Readability Formulas](https://readabilityformulas.com/readability-scoring-system.php) - For documents (.txt, .pdf, or .docx) and texts.
+- [SpokesX Caption & Subtitle Readability Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Checks line length (CPL), reading speed (CPS), and cue dwell time for tutorial video subtitles (.vtt or .srt) and scripts without an account.
 - [Wordcalc](https://www.wordcalc.com/readability/) - For texts only.
 
 ## Technical illustrations
