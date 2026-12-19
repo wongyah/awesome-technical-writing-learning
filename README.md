@@ -114,6 +114,7 @@ Now, you can use your writing skills to improve your technical documentation!
 - [Grammarly](https://www.grammarly.com/) - Online grammar checker that automatically evaluates writing quality.
 - [QuillBot](https://quillbot.com/) - Online grammar checker and rewriting tool.
 - [LanguageTool](https://languagetool.org/) - AI-based spelling, style and grammar checker.
+- [Alfred Scholar](https://www.alfredscholar.com/) - Academic research and LaTeX writing workspace with literature search across Semantic Scholar, Crossref, and arXiv, live preview, and verified BibTeX citations.
 
 ### Readability checkers
 
