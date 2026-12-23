@@ -317,7 +317,7 @@ Use an **💻 online tool** to experiment the regex in the tutorial. It will mak
 - [Regex 101](https://regex101.com/) - Online tool to build, test and debug regexes.
 - [RegExr](https://regexr.com/) - Online tool to learn, build and test regexes.
 - [Pyrexp](https://pythonium.net/regex) - Online tool to visualize, test and debug Python regexes.
-- [Buidl Now! Regular Expression Tester](https://buidlnow.com/tools/regex-tester) - Online tool to test JavaScript regexes against sample text (without an account).
+- [Buidl Now! Regular Expression Tester](https://buidl.pzza.works/tools/regex-tester) - Online tool to test JavaScript regexes against sample text (without an account).
 
 > [!TIP]
 > You can also use a text editor with support for regex, such as VS Code.
